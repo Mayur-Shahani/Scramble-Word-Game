@@ -16,7 +16,7 @@ The **Word Scramble Game** is a fun and engaging console-based game that challen
 - **Hints**: Players can request hints after two incorrect guesses.
 - **Interactive Menu**: Access different features like "Play," "View High Score," "About Us," and "Exit."
 - **Replay Option**: Replay the game without restarting the application.
-- **Secure Password Input**: Passwords are masked during entry for enhanced security.
+- **Masked Password Input**: Password characters are hidden while typing. Passwords are stored as salted PBKDF2-HMAC-SHA256 hashes; masking input alone does not secure stored passwords.
 
 ---
 
@@ -24,7 +24,7 @@ The **Word Scramble Game** is a fun and engaging console-based game that challen
 - C++ compiler (e.g., GCC or MSVC)
 - A text editor or IDE (e.g., Visual Studio Code, Code::Blocks)
 - Files required:
-  - `users.txt`: Stores user credentials in the format `username:password:email`.
+  - `users.txt`: Stores usernames, salted password hashes, and email addresses. Passwords are not stored in plaintext.
   - `words.txt`: Contains words for the game.
   - `highscore.txt`: Stores the high score.
 
